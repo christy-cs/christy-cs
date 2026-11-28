@@ -1,7 +1,6 @@
-## About me
+## Hello!
 
 
-- I am a undergrad student at the University of Illinois, Chicago
-- I'm from Chicago, Illinois
-- Computer Science major
-- When was a junior in high school, I became interested in CS from by AP Computer Science Principles class. Ever since then, I made the decision to continue my education of Computer Science. 
+My name is Christina ROjas-Diaz. I am an undergraduate student at the University of Illinois, Chicago.
+
+I first became interested in Computer Science when I was in my 3rd year of high school. I was introduced to it in my AP Computer Science Principles class where I learned the importance and fundamentals of technology. Building my first class projects showed me how problem-solving and creativity intersect in software.
