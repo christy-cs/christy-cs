@@ -11,5 +11,5 @@ Looking ahead, I am excited to keep growing my development skills, take on large
 
 ### Featured Projects (Table of Contents)
 
-* **[Desktop Mini Calendar Widget](https://github.com/christyrd17/Cozy-calender-widget)** — A personal desktop widget built with HTML, CSS, JavaScript, and Electron that reads the system clock to display the current month, weekday, and date in a clean card layout
-* **[Personal Portfolio Website](https://github.com/christyrd17/personal-portfolio-website)** — A responsive website featuring interactive project filter buttons, built from scratch with HTML, CSS, and JavaScript
+* **[Desktop Mini Calendar Widget](https://github.com/christyrd17/Cozy-Calendar-Widget)** — A personal desktop widget built with HTML, CSS, JavaScript, and Electron that reads the system clock to display the current month, weekday, and date in a clean card layout
+* **[Personal Portfolio Website](https://github.com/christyrd17/Personal-Website)** — A responsive website featuring interactive project filter buttons, built from scratch with HTML, CSS, and JavaScript
