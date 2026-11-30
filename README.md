@@ -9,6 +9,9 @@ Today, I am a junior studying computer science at UIC where I focus on frontend 
 
 Looking ahead, I am excited to keep growing my development skills, take on larger web applications, and eventually contribute to software teams building helpful and user-friendly products.
 
+**Technical Skills**
+HTML, CSS, JavaScript, Java, C++, Python, React
+
 ### Featured Projects (Table of Contents)
 
 * **[Desktop Mini Calendar Widget](https://github.com/christy-cs/Cozy-Calendar-Widget)** — A personal desktop widget built with HTML, CSS, JavaScript, and Electron that reads the system clock to display the current month, weekday, and date in a clean card layout
